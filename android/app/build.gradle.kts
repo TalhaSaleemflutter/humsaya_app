@@ -54,3 +54,7 @@ dependencies {
     implementation("com.google.maps.android:android-maps-utils:3.6.0")
     add("coreLibraryDesugaring", "com.android.tools:desugar_jdk_libs:2.0.4")
 }
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
